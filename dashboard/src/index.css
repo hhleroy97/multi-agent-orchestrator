@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 214 56% 97%;
+  --foreground: 213 61% 9%;
+  --card: 0 0% 100%;
+  --card-foreground: 213 61% 9%;
+  --primary: 221 100% 58%;
+  --primary-foreground: 0 0% 100%;
+  --muted: 217 59% 95%;
+  --muted-foreground: 220 18% 44%;
+  --accent: 218 100% 93%;
+  --accent-foreground: 216 82% 25%;
+  --border: 217 51% 86%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  margin: 0;
+  font-family:
+    'IBM Plex Sans',
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background:
+    radial-gradient(1200px 500px at 15% -20%, #dce9ff 0%, transparent 60%),
+    radial-gradient(900px 450px at 100% 0%, #edf2ff 0%, transparent 58%),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+}
